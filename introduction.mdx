@@ -1,0 +1,137 @@
+---
+title: Introduction to White Expert
+description: Discover White Expert, the AI-powered service for generating unique white pages that pass Google moderation in seconds, tailored for various arbitration niches like Nutra, Crypto, and Gambling.
+---
+
+<Callout kind="info" title="Starter Kit Template">
+  This documentation was generated as a starter kit template based on your brand. Please review and customize the content to accurately reflect your product's features, APIs, and capabilities.
+</Callout>
+
+## Overview
+
+White Expert empowers you to create high-quality white pages that pass Google moderation in just 30 seconds. Using advanced AI, it generates fully autonomous landing pages tailored to any arbitration niche, eliminating the need for CMS, templates, or manual coding. Achieve a 95% approval rate with content optimized for GEO, language, and audience.
+
+<Columns cols={3}>
+  <Card title="Fully Autonomous" icon="cpu" href="#autonomous">
+    AI handles everything from content to design—no manual intervention required.
+  </Card>
+  <Card title="Moderation-Optimized" icon="shield-check" href="#algorithms">
+    Algorithms adapt pages to meet strict moderation standards across verticals.
+  </Card>
+  <Card title="Any Niche Support" icon="globe" href="#niches">
+    Perfect for Nutra, Crypto, Gambling, eComm, Dating, and more.
+  </Card>
+</Columns>
+
+## Supported Verticals and Niches
+
+White Expert excels in complex arbitration verticals. It automatically crafts native, deep-content sites that build trust and drive conversions.
+
+<Tabs>
+  <Tab title="Nutra & Health" icon="activity">
+    Generate supplement landing pages with medical-grade content and testimonials.
+  </Tab>
+  <Tab title="Crypto & Finance" icon="dollar-sign">
+    Create compliant pages for trading platforms, wallets, and DeFi offers.
+  </Tab>
+  <Tab title="Gambling & Betting" icon="dice">
+    Build casino and sportsbook sites with localized promotions and odds displays.
+  </Tab>
+</Tabs>
+
+<Callout kind="success">
+  Over 1500 generations monthly pass moderation at 95% success rate.
+</Callout>
+
+## Output Formats
+
+Choose your preferred format: static HTML for quick deploys, PHP for dynamic sites, or React for interactive experiences.
+
+<CodeGroup tabs="HTML,PHP,React">
+  ```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generated White Page</title>
+</head>
+<body>
+  <h1>Your Optimized Landing</h1>
+  <p>AI-generated content here.</p>
+</body>
+</html>
+  ```
+  ```php
+<?php
+// Dynamic white page
+$pageData = json_decode(file_get_contents('data.json'), true);
+?>
+<!DOCTYPE html>
+<html>
+<head><title><?php echo $pageData['title']; ?></title></head>
+<body>
+  <h1><?php echo $pageData['headline']; ?></h1>
+</body>
+</html>
+  ```
+  ```jsx
+import React from 'react';
+
+const WhitePage = ({ data }) => (
+  <div>
+    <h1>{data.headline}</h1>
+    <p>{data.content}</p>
+  </div>
+);
+
+export default WhitePage;
+  ```
+</CodeGroup>
+
+## Why Choose White Expert
+
+Select White Expert for speed, compliance, and scalability. Teams use it for funnels in high-risk verticals, saving hours on verstatka and content creation. Deploy multi-page sites, mini-games, or eComm stores effortlessly.
+
+## Quick Start
+
+Get your first white page live in minutes.
+
+<Steps>
+  <Step title="Register" icon="user-plus">
+    
+Register at [white.expert/register](https://white.expert/register).
+  
+  </Step>
+  <Step title="Generate Page" icon="sparkles">
+    
+Use the dashboard or API:
+  
+````bash
+curl -X POST https://api.example.com/v1/generate \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -d '{
+    "niche": "nutra",
+    "geo": "US",
+    "offer": "weight-loss"
+  }'
+````
+  
+  </Step>
+  <Step title="Deploy" icon="upload-cloud">
+    
+Download HTML/PHP/React and host on your server.
+  
+  </Step>
+</Steps>
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="book-open" href="/quickstart">
+    Detailed setup instructions.
+  </Card>
+  <Card title="API Reference" icon="code" href="/authentication">
+    Integrate programmatically.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Customize your first generation with specific prompts for best results. Explore [supported niches](#supported-verticals-and-niches) next.
+</Callout>

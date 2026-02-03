@@ -1,0 +1,161 @@
+---
+title: Customizing Your White Pages
+description: Learn how to refine prompts and configure generations to match specific project needs, ensuring high approval rates across complex verticals.
+---
+
+## Overview
+
+Customize Hunter-generated white pages to fit your arbitrage niche, GEO, and moderation requirements. Refine prompts for targeted content, adjust structures for multi-page sites or e-commerce layouts, select technologies like PHP or React, and iterate previews for optimal results. This guide walks you through each step to achieve 95%+ approval rates.
+
+<Callout kind="tip">
+Start with a base prompt and iterate 2-3 times per generation for best results.
+</Callout>
+
+## Crafting Effective Prompts for Niches
+
+Effective prompts drive high-quality, native-looking content that passes moderation. Focus on niche specifics, audience pain points, and compliance keywords.
+
+<Steps>
+  <Step title="Define Niche and GEO" icon="target">
+    Specify vertical (Nutra, Gambling, Crypto) and target language/region.
+  </Step>
+  <Step title="Include Key Elements" icon="edit-3">
+    Add trust signals like testimonials, FAQs, and native imagery descriptions.
+  </Step>
+  <Step title="Add Moderation Guardrails" icon="shield">
+    Instruct to avoid aggressive claims and use soft-sell language.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Nutra Example" icon="pill">
+````json
+{
+  "niche": "weight loss supplements",
+  "geo": "US",
+  "structure": "landing page with testimonials",
+  "tone": "educational, trust-building",
+  "avoid": "miracle cure claims"
+}
+````
+  </Tab>
+  <Tab title="Gambling Example" icon="dice-5">
+````json
+{
+  "niche": "online casino",
+  "geo": "BR",
+  "structure": "multi-page with games preview",
+  "tone": "entertaining, responsible gaming",
+  "compliance": "age verification emphasis"
+}
+````
+  </Tab>
+</Tabs>
+
+## Adjusting Structure for Sites
+
+Tailor output to complex layouts like multi-page funnels or e-commerce stores.
+
+<Columns cols={2}>
+  <Card title="Multi-Page Sites" icon="layers" href="#multi-page">
+    Generate interconnected pages for app-download or soft-promo verticals.
+  </Card>
+  <Card title="E-Commerce Layouts" icon="shopping-cart" href="#ecommerce">
+    Create shop-like designs with product grids and checkout flows.
+  </Card>
+</Columns>
+
+### Multi-Page Sites
+
+Use prompts specifying page hierarchy.
+
+<CodeGroup tabs="Prompt,Generated Structure">
+```text
+Generate a 5-page funnel: homepage, about, products, reviews, contact.
+Link pages naturally with native navigation.
+```
+```mermaid
+graph TD
+    A[Homepage] --> B[About]
+    A --> C[Products]
+    C --> D[Reviews]
+    B --> E[Contact]
+```
+</CodeGroup>
+
+### E-Commerce Layouts
+
+Prompt for dynamic elements like carts.
+
+```javascript
+const prompt = {
+  type: 'ecommerce',
+  pages: ['shop', 'product-detail', 'cart'],
+  features: ['product grid', 'reviews', 'trust badges']
+};
+```
+
+## Selecting Output Technologies
+
+Choose frameworks that match your deployment needs.
+
+<Expandable title="PHP for Simple Hosting" default-open="true">
+PHP outputs work seamlessly with shared hosting.
+
+```bash
+# Generated files: index.php, config.php
+<?php
+// Example snippet from generated page
+include 'header.php';
+echo generateContent($prompt);
+include 'footer.php';
+?>
+```
+</Expandable>
+
+<Expandable title="React for SPAs">
+React bundles offer interactive experiences.
+
+```jsx
+// Generated App.js structure
+import React from 'react';
+function WhitePage({ content }) {
+  return <div>{content}</div>;
+}
+export default WhitePage;
+```
+</Expandable>
+
+## Previewing and Iterating
+
+Review generations in real-time and refine.
+
+<Steps>
+  <Step title="Generate Preview" icon="eye">
+    Use the dashboard previewer at `https://dashboard.hunter.io/preview`.
+  </Step>
+  <Step title="Check Moderation Fit" icon="check-circle">
+    Scan for compliance using built-in checker.
+  </Step>
+  <Step title="Regenerate with Tweaks" icon="refresh-cw">
+    Adjust prompt and re-run (limit 5 iterations per session).
+  </Step>
+</Steps>
+
+<Callout kind="success">
+Iterate prompts by adding specifics from failed moderations to boost approval rates.
+</Callout>
+
+## Best Practices
+
+- Test 3-5 prompt variations per niche.
+- Use GEO-specific keywords from top-ranking sites.
+- Preview on mobile/desktop for responsiveness.
+
+| Aspect | Recommendation | Benefit |
+|--------|----------------|---------|
+| Prompt Length | 100-300 words | Balances detail and focus |
+| Iterations | 2-4 per page | Improves quality without over-editing |
+| Tech Choice | PHP for speed, React for interactivity | Matches deployment pipeline |
+
+Link to [Quickstart](/quickstart) for your first generation.
